@@ -1,3 +1,3 @@
-# FU
+
 the birth of expressionism and the death of hollywood
 such cultural misgivings--and herein lies the basis for american expressionism were articulated more clearly in terms of narrative style and characterization than in terms of plot. although most noir films incorporate hollywood's requisite "happy ending" to take care of superficial plot conflicts, the bleak, fatalistic depiction of the american urban milieu qualified--if it did not toally deny--that resolution. thoughout the 1940s, hollywood's problem-solving function was shifting away from its predominantly sociological impulse adn giving more attention to cinematic artistry. social problems would continue to motivate and provide a narraitive context for noir films during this decade, ofcourse, but the solutions to these problems became increasingly artificial, formalized,stylized to the point where, as schrader suggests, narrative resolution was as significant aesthetically as it was sociologically.
